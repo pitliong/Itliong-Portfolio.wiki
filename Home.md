@@ -5,4 +5,5 @@
 # Why do we rely on these practices?
 In the technological world, we have always been relying on ethical, legal, and security practices within the IT field. In this page, we can dive deep into the how and why these practices are so important to the world of technology and how these practices effect how we use the Web.
 
-## Ethical Frameworks
+# Ethical dilemmas in emerging technologies
+Emerging technologies, such as Artificial Intelligence (A.I.), biotechnology, data privacy, and blockchains, present unique dilemmas and challenges to traditional ethical frameworks. Some of these technologies my alter how we use modern ethical framework, whereas these challenges would include online health implications, greater risks of associating with A.I., infodemic issues, and developing sustainable environments. These can be addressed to legal policies and regulations, however, there has been limited progress made with fewer success compared to innovative technology developments. 
