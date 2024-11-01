@@ -1,1 +1,8 @@
 ## How will does our ethical, legal, and security practices support impact the IT field?
+
+![Ethical, Legal, and Security balance](https://dvopulse.com/wp-content/uploads/2023/10/Exploring-the-Legal-and-Ethical-Issues-in-Cybersecurity-A-Comprehensive-Analysis.webp)
+
+# Why do we rely on these practices?
+In the technological world, we have always been relying on ethical, legal, and security practices within the IT field. In this page, we can dive deep into the how and why these practices are so important to the world of technology and how these practices effect how we use the Web.
+
+## Ethical Frameworks
