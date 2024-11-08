@@ -1,5 +1,4 @@
-## How will does our ethical, legal, and security practices support impact the IT field?
-
+How well does ethical practices, legal requirements, and security measures affect the technical world?
 ![Ethical, Legal, and Security balance](https://dvopulse.com/wp-content/uploads/2023/10/Exploring-the-Legal-and-Ethical-Issues-in-Cybersecurity-A-Comprehensive-Analysis.webp)
 
 # Why do we rely on these practices?
